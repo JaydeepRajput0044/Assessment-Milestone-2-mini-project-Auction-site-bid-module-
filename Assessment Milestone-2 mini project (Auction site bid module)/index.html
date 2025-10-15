@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Auction</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validate.js" defer></script>
+</head>
+<body>
+
+    <div class="auction-container">
+        <h2>Welcome to AP Auctions. Please Enter Bid.</h2>
+
+        <form action="bid.jsp" method="post" onsubmit="return validateBidForm();">
+
+            <label for="id">Item ID:</label>
+            <input type="text" id="id" name="itemId" placeholder="Enter Item ID">
+
+            <label for="name">Item Name:</label>
+            <input type="text" id="name" name="itemName" placeholder="Enter Item Name">
+
+            <label for="bidder">Your Name:</label>
+            <input type="text" id="bidder" name="bidderName" placeholder="Enter Your Name">
+
+            <label for="amount">Your Bid Amount:</label>
+            <input type="text" id="amount" name="bidAmount" placeholder="Enter Bid Amount">
+
+            <input type="submit" value="Submit Bid">
+
+        </form>
+    </div>
+
+</body>
+</html>
